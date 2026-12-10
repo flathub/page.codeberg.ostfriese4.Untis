@@ -97,8 +97,8 @@
             "sources": [
                 {
                     "type": "file",
-                    "url": "https://files.pythonhosted.org/packages/17/d6/7ae72f667bbda4d1c2148e5f151e916feb736778be1f4d3c9d7513f21c81/pyotp-2.12.4-py3-none-any.whl",
-                    "sha256": "1b7e4acda5f95b0bec4909fa0e49312f794f43578ff7ba91a930e63ad3a113e0",
+                    "url": "https://files.pythonhosted.org/packages/d6/02/28219a3744301406909d1ba1ef21368d320ff06225f83801a0e9e9d257a1/pyotp-2.12.5-py3-none-any.whl",
+                    "sha256": "c1048a63b47a22bf59baa322f7799f0cac8fcf509d411fd1ca92dce0b087c827",
                     "x-checker-data": {
                         "type": "pypi",
                         "name": "pyotp",
@@ -175,8 +175,8 @@
             "sources": [
                 {
                     "type": "file",
-                    "url": "https://files.pythonhosted.org/packages/1a/92/7e2dc370a5d307cc3f932fd9349b2ea7bf0a76e2d19a87a4f3b6c9aba4c3/zxing_cpp-3.2.1.tar.gz",
-                    "sha256": "3ca281c3755087bfdc0ce0b234cea0e00a8b85835036e6bbda344a4d7c658a02",
+                    "url": "https://files.pythonhosted.org/packages/80/fc/313ba987568ca1570b710ed9b1c55939586b60af6bca66582b6fd0177ef3/zxing_cpp-3.2.2.tar.gz",
+                    "sha256": "bf36676ab13f5c9f084ade185b9bdafd590f7a88eba9f3aec56f1c61483d303f",
                     "x-checker-data": {
                         "type": "pypi",
                         "name": "zxing-cpp"

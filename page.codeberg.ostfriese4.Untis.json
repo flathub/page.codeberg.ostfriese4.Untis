@@ -35,8 +35,8 @@
                 {
                     "type": "git",
                     "url": "https://codeberg.org/ostfriese4/untix.git",
-                    "tag": "v5.2.1",
-                    "commit": "f4bf3ca22ff59c52f0e020296db9e483c38d9112",
+                    "tag": "v5.3.0",
+                    "commit": "379c3041d10c4044969d0635a4c41ac26ad954d0",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"

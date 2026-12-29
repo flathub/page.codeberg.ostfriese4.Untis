@@ -175,8 +175,8 @@
             "sources": [
                 {
                     "type": "file",
-                    "url": "https://files.pythonhosted.org/packages/80/fc/313ba987568ca1570b710ed9b1c55939586b60af6bca66582b6fd0177ef3/zxing_cpp-3.2.2.tar.gz",
-                    "sha256": "bf36676ab13f5c9f084ade185b9bdafd590f7a88eba9f3aec56f1c61483d303f",
+                    "url": "https://files.pythonhosted.org/packages/7a/62/70a7611eb4a01b882965e4daabaa6741cc1d74d2c9f99e95893d5777c4fa/zxing_cpp-3.2.3.tar.gz",
+                    "sha256": "040b2f05bef019a802f77279657a0f7e2c667e2f38e65b8963f81500b955fa6b",
                     "x-checker-data": {
                         "type": "pypi",
                         "name": "zxing-cpp"

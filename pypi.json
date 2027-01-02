@@ -79,8 +79,8 @@
             "sources": [
                 {
                     "type": "file",
-                    "url": "https://files.pythonhosted.org/packages/ce/a4/9cc30690a394a8305e8be4c9036aa16d0dfddadd09079860b582f562496d/pillow-13.0.0.tar.gz",
-                    "sha256": "cdcd1ba258178f7356d74170c9a81ba4eab6a5d55748bc402a5a2a6fe6be3510",
+                    "url": "https://files.pythonhosted.org/packages/4a/ad/643c34dbd35d4a5e2b4959322b17e7d0f2764aeafc8d878a6b6fc8fc3dd2/pillow-13.1.0.tar.gz",
+                    "sha256": "ba101764ecbd9860f944a0ef1ae0641c253d657d2a6a7dec971a155dd745192f",
                     "x-checker-data": {
                         "type": "pypi",
                         "name": "pillow"
@@ -175,8 +175,8 @@
             "sources": [
                 {
                     "type": "file",
-                    "url": "https://files.pythonhosted.org/packages/80/fc/313ba987568ca1570b710ed9b1c55939586b60af6bca66582b6fd0177ef3/zxing_cpp-3.2.2.tar.gz",
-                    "sha256": "bf36676ab13f5c9f084ade185b9bdafd590f7a88eba9f3aec56f1c61483d303f",
+                    "url": "https://files.pythonhosted.org/packages/7a/62/70a7611eb4a01b882965e4daabaa6741cc1d74d2c9f99e95893d5777c4fa/zxing_cpp-3.2.3.tar.gz",
+                    "sha256": "040b2f05bef019a802f77279657a0f7e2c667e2f38e65b8963f81500b955fa6b",
                     "x-checker-data": {
                         "type": "pypi",
                         "name": "zxing-cpp"
